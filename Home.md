@@ -26,3 +26,6 @@ Note that **all** Music Maker items require the Crystal Ball to craft.
   * Requires - Copper Watch or Tin Watch
 
 ## Playing Music
+To play music, lay your note blocks left to right in the order you would like them to play. Every note must touch the next note. At the start of your song, connect a Music Player tile to the first note. Powering the music player with a switch will start the music. You can use multiple music players tied to one switch in order to play more than one note at a time. Up to 10 notes can be played at once.
+
+All notes take up one quarter of a beat (ie. sixteenth notes). Use the Pause Note tile (obtained from the Music Note Box) to skip playing a note.

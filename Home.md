@@ -1,0 +1,28 @@
+# UNDER CONSTRUCTION
+
+# Music Maker - Terraria Mod for tModLoader
+
+Music Maker allows players to create music in Terraria by using note blocks. Included instruments include a synthesizer for playing melody (treble) notes, a bass synthesizer, and drums. 
+
+## Recipes
+A set of recipes can be used to get all the necessary tools needed for creating your own music (or you can just take the easy way out and use Cheat Sheet mod, but hey, that's cheating!).
+
+Note that **all** Music Maker items require the Crystal Ball to craft.
+* Music Note Box - Right click this item to receive a bundle of music notes.
+  * Requires - Music Box, Harp
+* Drum Note Box - Right click this item to receive a bundle of percussion notes.
+  * Requires - Music Box, Bell
+* Gold Music Player - Power this item to play the music notes that you have set at 180 BPM. 
+  * Requires - Gold Watch or Platinum Watch
+* Silver Music Player - Power this item to play the music notes that you have set at 120 BPM.
+  * Requires - Silver Watch or Tungsten Watch
+* Bronze Music Player - Power this item to play the music notes that you have set at 80 BPM.
+  * Requires - Copper Watch or Tin Watch
+* Gold Bass Music Player - Power this item to play the music notes that you have set at 180 BPM. Plays bass notes. 
+  * Requires - Gold Watch or Platinum Watch
+* Silver Bass Music Player - Power this item to play the music notes that you have set at 120 BPM. Plays bass notes.
+  * Requires - Silver Watch or Tungsten Watch
+* Bronze Bass Music Player - Power this item to play the music notes that you have set at 80 BPM. Plays bass notes.
+  * Requires - Copper Watch or Tin Watch
+
+## Playing Music
